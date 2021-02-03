@@ -14,5 +14,5 @@ We have not started the development yet, but we have met for probably 40-50 minu
 
 ![J.E.H. MacDonald - Mist Fantasy](https://media.discordapp.net/attachments/799136420748984343/804088578232942652/ef7fdbb5cac4dbaa90acb1254a30b209.png)
 
-J.E.H. MacDonald - Mist Fantasy
+[J.E.H. MacDonald - Mist Fantasy] 
 The artwork above is an environment our group will be recreating in 3D for implementation in A-frame.
