@@ -1,8 +1,3 @@
-![J.E.H. MacDonald - Mist Fantasy](https://media.discordapp.net/attachments/799136420748984343/804088578232942652/ef7fdbb5cac4dbaa90acb1254a30b209.png)
-
-J.E.H. MacDonald - Mist Fantasy
-The artwork above is an environment our group will be recreating in 3D for implementation in A-frame.
-
 # Brief Overview/Introduction
 For milestone 1 we established our team members' roles for the term project. My group members are Will and Noreen. Two of three members have strengths and interest in 3D graphics and design, so we decided to focus on coding a system that emphasizes ways to showcase graphics. We want to create a visual experience based on artworks from the Group of Seven. They are a historically prominent group of Canadian artists who painted landscapes from 1920 to 1933. Our concept is to recreate landscapes paintings in 3D and to have users interact within the environment to manipulate objects. (Ex. Restore colour)
 
@@ -16,3 +11,8 @@ We were successful in meeting up and keeping organized. I would like to give cre
 
 # Number of hours spent on project
 We have not started the development yet, but we have met for probably 40-50 minutes for discussions. Although, I am aware that Will has been working on his assignment 2 submission while keeping in mind of ideas to implement into the term project.
+
+![J.E.H. MacDonald - Mist Fantasy](https://media.discordapp.net/attachments/799136420748984343/804088578232942652/ef7fdbb5cac4dbaa90acb1254a30b209.png)
+
+J.E.H. MacDonald - Mist Fantasy
+The artwork above is an environment our group will be recreating in 3D for implementation in A-frame.
