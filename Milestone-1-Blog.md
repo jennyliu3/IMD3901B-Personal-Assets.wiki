@@ -10,4 +10,4 @@ We had no challenges for this milestone. I think that the main challenge in gene
 We were successful in meeting up and keeping organized. I would like to give credit to Noreen for creating a Discord server and to Will for creating our repo for the project. 
 
 # Number of hours spent on project
-We have not started the development yet, but we have met for probably 40-50 minutes for discussions. 
+We have not started the development yet, but we have met for probably 40-50 minutes for discussions. Although, I am aware that Will has been working on his assignment 2 submission while keeping in mind of ideas to implement into the term project.
