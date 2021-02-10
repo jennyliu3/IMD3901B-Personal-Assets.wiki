@@ -9,4 +9,4 @@ We
 
 # Number of hours spent on project
 We 
-![J.E.H. MacDonald - Mist Fantasy](https://imgur.com/a/zHaxtTa)
+![J.E.H. MacDonald - Mist Fantasy](https://i.imgur.com/Ci0ji0m.jpg)
