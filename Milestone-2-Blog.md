@@ -9,5 +9,5 @@ There have been a handful of assignments to complete during the week of this mil
 Despite the busy schedules, our group was able to maintain project organization by using our Discord server to communicate. Whether it be for issues or notes for each other, we were diligent at informing each other of things that may affect our group's progress. It seems that in our case, it is more effective to communicate this way than through GitHub. This is likely because we use Discord in our daily lives. 
 
 # Number of hours spent on project
-For this milestone, I spent another 2.5 hours on planning and drafting the 3D environment I will be building. Throughout this week, I plan to put in enough hours to be well prepared for the proposal submission and alpha presentations. Below, I have linked an image of the layout I drafted of the painting I will be re-creating in 3D.
+For this milestone, I spent another 2.5 hours on planning and drafting the layout of the 3D environment I will be building. Throughout this week, I plan to put in enough hours to be well prepared for the proposal submission and alpha presentations. Below, I have linked an image of the layout I drafted of the painting I will be re-creating in 3D.
 ![J.E.H. MacDonald - Mist Fantasy](https://i.imgur.com/Ci0ji0m.jpg)
