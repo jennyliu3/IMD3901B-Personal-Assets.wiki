@@ -6,7 +6,10 @@ This week, there were significantly more challenges and concerns I had. Some of 
 Another main concern I have is how the player camera will move along the y-axis when above uneven terrain. I avoided modelling the mountains in the 3D environment for now.
 
 # Successes
-I had struggled a lot, but I was also successful in various ways.
+I had struggled a lot, but I was also successful in various ways. I was able to figure how to to organize my geometries' hierarchy, made a near-final version of an asset, set up mirror modelling, and learned that it is actually not too difficult to create organic shapes with Maya. I believe that reviewing Maya tools was well worth it. 
 
 # Number of hours spent on project
-For this milestone, I spent 4 hours on modelling in Maya. If not for another course's exam earlier this week, I believe I could have completed more within the week. Below, I have linked an image of the low poly version of some of the models I worked on.
+For this milestone, I spent 4 hours on modelling in Maya, researching how to fix issues like lumpiness in geometry using various methods, and experimenting with fencing to make edges appear sharper. Overall, for this milestone, I spent most of my time experimenting with building in Maya.
+
+Below, I have linked an image of part of a canoe asset I worked on, shown in low-poly and in a smoother view. Later on I will add additional canoe components and group everything together.
+![3D model - canoe](https://imgur.com/GiMj7bL)
