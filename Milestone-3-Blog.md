@@ -9,7 +9,7 @@ Another main concern I have is how the player camera will move along the y-axis 
 I had struggled a lot, but I was also successful in various ways. I was able to figure how to to organize my geometries' hierarchy, made a near-final version of an asset, set up mirror modelling, and learned that it is actually not too difficult to create organic shapes with Maya. I believe that reviewing Maya tools was well worth it. 
 
 # Number of hours spent on project
-For this milestone, I spent 4 hours on modelling in Maya, researching how to fix issues like lumpiness in geometry using various methods, and experimenting with fencing to make edges appear sharper. Overall, for this milestone, I spent most of my time experimenting with building in Maya.
+For this milestone, I spent 3.5 to 4 hours on modelling in Maya, researching how to fix issues like lumpiness in geometry using various methods, and experimenting with fencing to make edges appear sharper. Overall, for this milestone, I spent most of my time experimenting with building in Maya.
 
 Below, I have linked an image of part of a canoe asset I worked on, shown in low-poly and in a smoother view. Later on I will add additional canoe components and group everything together.
 ![3D model - canoe](https://i.imgur.com/GiMj7bL.jpg)
