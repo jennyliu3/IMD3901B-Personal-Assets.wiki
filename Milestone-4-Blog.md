@@ -11,4 +11,4 @@ In the amount of time I worked on my tasks, I was successful in creating the res
 Due to the work schedule I had, I worked on polishing the models I had created previously for about 2 hours.
 
 Pictured below is the low fidelity terrain I created for the forest scene.
-![3D model - terrain](https://imgur.com/Z5OtZWR)
+![3D model - terrain](https://i.imgur.com/Z5OtZWR.jpg)
