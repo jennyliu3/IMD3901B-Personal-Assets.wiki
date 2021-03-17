@@ -9,4 +9,4 @@ Experimented with layers by raising the whole terrain and placing a mountainous 
 
 # Number of hours spent on project
 I spent about 6 hours adjusting models and duplicating them to populate the forest scene. Pictured below is the scene with duplicated objects to simulate a populated forest.
-![](https://i.imgur.com/37LteAi.jpg)
+![](https://i.imgur.com/FHOUquZ.jpg)
