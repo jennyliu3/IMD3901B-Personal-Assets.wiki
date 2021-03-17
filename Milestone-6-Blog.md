@@ -8,5 +8,5 @@ Milestone 6 roughly marks the halfway point of the project's overall completion.
 Experimented with layers by raising the whole terrain and placing a mountainous layer below it. This elevates the depth of field by obstructing the intersections of the mountains in the background with the floor geometry.
 
 # Number of hours spent on project
-Pictured below is the scene with duplicated objects to simulate a populated forest.
+I spent about 6 hours adjusting models and duplicating them to populate the forest scene. Pictured below is the scene with duplicated objects to simulate a populated forest.
 ![](https://i.imgur.com/37LteAi.jpg)
