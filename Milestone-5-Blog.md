@@ -10,3 +10,4 @@ I was able to complete 3/4 of the foliage-asset models for milestone 5 with medi
 # Number of hours spent on project
 I spent about 8 hours modelling the tree assets. Although the medium fidelity models are complete, there are a few things I would like to tweak for the next milestone.
 Pictured below are the assets with flat textures applied.
+![](https://i.imgur.com/EGJDcTU.jpg)
