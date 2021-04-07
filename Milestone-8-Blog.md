@@ -6,5 +6,5 @@ For this milestone, our group entered the final stages of development. With grap
 
 
 # Number of hours spent on project
-I had spent about 2-3 hours uploading and converting 3D models to be used in A-Frame.
+I had spent about 2-3 hours uploading, adjusting, and converting 3D models to be used in A-Frame.
 ![](https://i.imgur.com/HyCiHS8.jpg)
