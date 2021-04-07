@@ -7,5 +7,5 @@ Although not yet complete, I was successful in preparing the composition of the 
 
 # Number of hours spent on project
 I had spent about 3 hours uploading, adjusting, and converting 3D models in the A-Frame project. The first image shows the Hurdy Gurdy scene in A-Frame and the second image is of the Mist Fantasy scene uploaded to sketchfab.
-![](blob:https://imgur.com/82c871d4-9316-4259-b648-de16b2d2ea0b)
+![](https://imgur.com/rqODDJc)
 ![](https://i.imgur.com/HyCiHS8.jpg)
