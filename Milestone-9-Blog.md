@@ -5,7 +5,7 @@ A personal challenge I faced was pushing myself to continue the tedious work of 
 My second biggest challenge was having to re-export and re-texture my Mist Fantasy models which was very tedious. I had to use an external program to convert the file types and it was not completely seamless.
 In addition to this, I forgot how to pull and commit to the project so Will gave me and Noreen a quick rundown. It was very helpful.
 # Successes
-Although slightly off schedule, our team is doing very well in terms of completing the project in time for the final presentation. Overall I am very glad that I was able to experience this kind of group dynamic 
+Although slightly off schedule, our team is doing very well in terms of completing the project in time for the final presentation. Overall I am very glad that I was able to experience this kind of group dynamic after so many instances of being over-worked and stressed out.
 
 # Number of hours spent on project
 I spent about 6 hours on this milestone.
