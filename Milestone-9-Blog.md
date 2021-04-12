@@ -8,5 +8,5 @@ In addition to this, I forgot how to pull and commit to the project so Will gave
 Although slightly off schedule, our team is doing very well in terms of completing the project in time for the final presentation. Overall I am very glad that I was able to experience this kind of group dynamic after so many instances of being over-worked and stressed out.
 
 # Number of hours spent on project
-I spent about 6 hours on this milestone.
-![](https://i.imgur.com/HyCiHS8.jpg)
+I spent about 6 hours on this milestone. Below is the scene Mist Fantasy implemented into A-Frame
+![](https://i.imgur.com/BABwWlE.jpg)
